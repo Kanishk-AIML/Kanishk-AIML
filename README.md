@@ -1,11 +1,11 @@
 # 💫 Hi 👋, I'm Kanishk
 **AIML Student || Python Developer || Open Source Learner**
 
-Email Me 👉 ✉️ **kanishk85348@gmial.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **kanishk8534@gmial.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Portfolio
 - 🌱 **I’m currently learning:** Python
-- 📫 **How to reach me:** kanishk85348@gmial.com
+- 📫 **How to reach me:** kanishk8534@gmial.com
 - 😄 **Pronouns:** Kanishk
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 ## 🌐 Socials:
